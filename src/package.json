@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "strict": true,
+    "outDir": "build"
+  },
+  "include": [
+    "*.ts"
+  ],
+  "rev": "btm4-be3a"
+}
+# dwz4jw
